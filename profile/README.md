@@ -13,13 +13,17 @@
 
 ---
 
-AITWorx, short for Applied Intelligence Technology Worx, is a software company in Fürth, Germany. We build on **Odoo 19** and create **AI agents** that work inside business systems, within strict limits.
+AITWorx, short for Applied Intelligence Technology Worx, is a digital transformation company based in Fürth, Germany. We design and build the digital systems a business runs on, and we put AI agents to work inside them under strict limits.
 
 &nbsp;
 
-**Odoo 19.** Our own modules for Odoo Community: payroll for Egypt, Central Bank of Egypt exchange rates, appointments, meeting rooms, and a signed update service that delivers module updates from inside Odoo.
+**Connected business systems.** The core of how a company operates, tailored to how it actually works and to the rules of its country.
 
-**Ergon.** Our AI operating system. Agents work as Odoo users through an MCP server, each with its own account, its own key and a fixed ceiling on what it may do.
+**AI agents that do real work.** Agents with their own accounts, fixed access limits and human approval where it matters.
+
+**Custom software and integrations.** Applications and connections that standard products do not cover.
+
+**Managed operations.** We run what we build: hosting, updates and support.
 
 &nbsp;
 
