@@ -2,32 +2,29 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../brand/aitworx-wordmark-light.svg">
-  <img src="../brand/aitworx-wordmark-dark.svg" alt="AITWorx" width="320">
+  <img src="../brand/aitworx-wordmark-dark.svg" alt="AITWorx" width="300">
 </picture>
 
-**Odoo and AI agents, engineered with care.**
+### Applied Intelligence Technology
 
-[Website](https://aitworx.com) &nbsp;·&nbsp; [info@aitworx.com](mailto:info@aitworx.com) &nbsp;·&nbsp; Fürth, Bayern, Germany
+[aitworx.com](https://aitworx.com) &nbsp;·&nbsp; [info@aitworx.com](mailto:info@aitworx.com) &nbsp;·&nbsp; Fürth, Germany
 
 </div>
 
 ---
 
-AITWorx is a software company based in Fürth, Germany. We build on **Odoo 19** and develop **AI agents** that work inside business systems with hard access limits and human approval where it matters.
+AITWorx, short for Applied Intelligence Technology Worx, is a software company in Fürth, Germany. We build on **Odoo 19** and create **AI agents** that work inside business systems, within strict limits.
 
-### What we work on
+&nbsp;
 
-| | |
-|---|---|
-| **Odoo 19** | Our own modules for Odoo Community, among them payroll for Egypt (social insurance contributions and salary tax), Central Bank of Egypt exchange rates, appointments and meeting rooms, and a signed in-Odoo module update service. |
-| **Ergon** | Our AI operating system: the place where AI agents work, are governed and are remembered. Agents act as Odoo users through an MCP server, each with its own account, its own key and a fixed ceiling on what it may do. |
+**Odoo 19.** Our own modules for Odoo Community: payroll for Egypt, Central Bank of Egypt exchange rates, appointments, meeting rooms, and a signed update service that delivers module updates from inside Odoo.
 
-### How we work
+**Ergon.** Our AI operating system. Agents work as Odoo users through an MCP server, each with its own account, its own key and a fixed ceiling on what it may do.
 
-- **Security first.** Secrets never live in code. Access is limited by design and checked from the outside.
-- **Documented.** Every repository carries the files that let people and agents pick up the work cold.
-- **Reviewed.** Changes are reviewed before they ship, and security-relevant changes get a second, independent look.
+&nbsp;
 
-### Get in touch
+<div align="center">
 
-Write to [info@aitworx.com](mailto:info@aitworx.com) or call +49 162 4573050. More at [aitworx.com](https://aitworx.com).
+Write to [info@aitworx.com](mailto:info@aitworx.com) &nbsp;·&nbsp; +49 162 4573050
+
+</div>
