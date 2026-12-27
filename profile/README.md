@@ -5,7 +5,7 @@
   <img src="../brand/aitworx-wordmark-dark.svg" alt="AITWorx" width="300">
 </picture>
 
-### Augmented Intelligence Technology
+### Advanced Intelligence Technology
 
 [aitworx.com](https://aitworx.com) &nbsp;·&nbsp; [info@aitworx.com](mailto:info@aitworx.com) &nbsp;·&nbsp; Bayern, Germany
 
@@ -13,7 +13,7 @@
 
 ---
 
-AITWorx, short for Augmented Intelligence Technology Worx, is a digital transformation company based in Bayern, Germany. We design and build the digital systems a business runs on, and we put AI agents to work inside them under strict limits.
+AITWorx, short for Advanced Intelligence Technology Worx, is a digital transformation company based in Bayern, Germany. We design and build the digital systems a business runs on, and we put AI agents to work inside them under strict limits.
 
 &nbsp;
 
