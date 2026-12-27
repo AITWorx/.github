@@ -7,13 +7,13 @@
 
 ### Applied Intelligence Technology
 
-[aitworx.com](https://aitworx.com) &nbsp;·&nbsp; [info@aitworx.com](mailto:info@aitworx.com) &nbsp;·&nbsp; Fürth, Germany
+[aitworx.com](https://aitworx.com) &nbsp;·&nbsp; [info@aitworx.com](mailto:info@aitworx.com) &nbsp;·&nbsp; Bayern, Germany
 
 </div>
 
 ---
 
-AITWorx, short for Applied Intelligence Technology Worx, is a digital transformation company based in Fürth, Germany. We design and build the digital systems a business runs on, and we put AI agents to work inside them under strict limits.
+AITWorx, short for Applied Intelligence Technology Worx, is a digital transformation company based in Bayern, Germany. We design and build the digital systems a business runs on, and we put AI agents to work inside them under strict limits.
 
 &nbsp;
 
